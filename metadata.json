@@ -1,0 +1,5 @@
+{
+  "name": "PDF to Pixels",
+  "description": "Convert PDF documents into high-quality images instantly. Download individual pages or bundle them into a ZIP archive. Includes AI-powered page analysis.",
+  "requestFramePermissions": []
+}
